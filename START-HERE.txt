@@ -1,0 +1,21 @@
+INVESTPRO MOBILE PWA — BEGINNER VERSION
+
+PHONE:
+1. Extract the ZIP.
+2. For the easiest test, open index.html in a browser.
+3. For INSTALL AS APP / Add to Home Screen, the files must be hosted over HTTPS (for example on cPanel).
+4. Open the hosted index.html in Chrome/Safari and choose Add to Home Screen / Install App.
+
+PORTALS:
+Member = member/index.html
+Admin = admin/index.html
+
+ADMIN DEMO:
+Username: admin
+Password: admin123
+
+EDIT:
+Admin -> Settings lets you edit site name, plan name, minimum amount, daily rate and duration.
+
+IMPORTANT:
+This is a browser/demo PWA. It uses localStorage and does not accept or transfer real money. Real public investment functionality requires secure server-side authentication/database, KYC/AML, payment controls and applicable regulatory approvals.
